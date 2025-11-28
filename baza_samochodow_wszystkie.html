@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baza Samochodów - Otomoto.pl</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.4/css/dataTables.bootstrap5.min.css">
+    <script src="https://cdn.datatables.net/1.13.4/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.4/js/dataTables.bootstrap5.min.js"></script>
+    <style>
+        body {
+            padding: 20px;
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .container-fluid {
+            max-width: 1600px;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .stats {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            font-size: 16px;
+        }
+        table.dataTable thead th {
+            background-color: #007bff;
+            color: white;
+            padding: 12px !important;
+        }
+        td {
+            max-width: 400px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            padding: 10px !important;
+        }
+        a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        a:hover {
+            color: #0056b3;
+            text-decoration: underline;
+        }
+        .dataTables_wrapper {
+            padding: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <h1>🚗 Baza Samochodów Osobowych z Otomoto.pl</h1>
+        <div class="stats">
+            <strong>📊 Łącznie samochodów:</strong> 100 | 
+            <strong>📅 Data utworzenia:</strong> 27 listopada 2025 | 
+            <strong>🔍 Źródło:</strong> otomoto.pl/osobowe
+        </div>
+        <table class="dataframe table table-striped table-hover">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Link</th>
+      <th>Marka</th>
+      <th>Model</th>
+      <th>Rok</th>
+      <th>Przebieg</th>
+      <th>Cena (PLN)</th>
+      <th>Paliwo</th>
+      <th>Skrzynia</th>
+      <th>Moc</th>
+      <th>Opis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/hyundai-kona-ID6HN1Wq.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Hyundai Kona 1.6 GDI Hybrid Premium DCT</td>
+      <td>2020</td>
+      <td>33 385 km</td>
+      <td>49900.00</td>
+      <td>Hybryda</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, Samochód jest w idealnym stanie, więcej zdjęć i informacji proszę pisać wyłącznie na mój adres e-mail: info@alphabet-de.com Whatsapp: Proszę podać model samochodu. Dziękuję bardzo !</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volkswagen-touran-ID6HN1YR.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volkswagen Touran 2.0 TDI BMT Active DSG</td>
+      <td>2021</td>
+      <td>84 300 km</td>
+      <td>59900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, Samochód jest w idealnym stanie, więcej zdjęć i informacji proszę pisać wyłącznie na mój adres e-mail: info@alphabet-de.com Whatsapp: Proszę podać model samochodu. Dziękuję bardzo !</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/hyundai-tucson-ID6HN1V8.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Hyundai Tucson 1.6 T-GDi N Line 4WD DCT</td>
+      <td>2020</td>
+      <td>25 426 km</td>
+      <td>70900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, Samochód jest w idealnym stanie, więcej zdjęć i informacji proszę pisać wyłącznie na mój adres e-mail: info@alphabet-de.com Whatsapp: Proszę podać model samochodu. Dziękuję bardzo !</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/ford-kuga-ID6HN1W5.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Ford Kuga 2.0 EcoBlue AWD Titanium X</td>
+      <td>2020</td>
+      <td>102 324 km</td>
+      <td>60900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, Samochód jest w idealnym stanie, więcej zdjęć i informacji proszę pisać wyłącznie na mój adres e-mail: info@alphabet-de.com Whatsapp: Proszę podać model samochodu. Dziękuję bardzo !</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volkswagen-caddy-ID6HN1Vs.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volkswagen Caddy</td>
+      <td>2021</td>
+      <td>98 134 km</td>
+      <td>59900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, Samochód jest w idealnym stanie, więcej zdjęć i informacji proszę pisać wyłącznie na mój adres e-mail: info@alphabet-de.com Whatsapp: Proszę podać model samochodu. Dziękuję bardzo !</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/mercedes-benz-gle-ID6HN16N.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Mercedes-Benz GLE</td>
+      <td>2021</td>
+      <td>43 000 km</td>
+      <td>349900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Prezentowany egzemplarz: Mercedes-Benz GLE 53 Coupe 4matic Sprzedaż w oparciu o: Faktura VAT23% Lokalizacja: Salon Emil Frey Select ul. Puławska 34 05-500 Piaseczno. CENA: 349 900zł brutto Wyposażenie: 01U Mercedes-Benz Connect - usługi nawigacyjne 04V Indeks prędkości/nośności 110Y + 115Y XL 085 Zmiana globalnego producenta na Mercedes-Benz AG 149U biel polarna - lakier uniwersalny 14U Pakiet integracji smartfona 16B Instrukcja obsługi i książka obsługi - polski 16U Integracja smartfona Apple C</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/alfa-romeo-giulia-ID6HN12k.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Alfa Romeo Giulia 2.0 Turbo 16V AT8-Q4 Veloce</td>
+      <td>2024</td>
+      <td>12 800 km</td>
+      <td>139900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>.WITAM BARDZO SERDECZNIE NA MOJEJ AUKCJI PRZEPIĘKNA ALFA ROMEO GIULIA Q4 2.0T 280PS VELOCE 4X4 W PIĘKNYM BIAŁYM KOLORZE Z CZARNYM SZKLANYM PANORAMICZNYM DACHEM ORAZ MEGA WYPOSAŻENIU, SPROWADZONE OD PIERWSZEGO WŁAŚCICIELA Z NIEMIEC! AUTO Z NAPĘDEM 4X4! AUTO JEST W STANIE SALONOWYM - PO PROSTU JEST JAK NOWE POSIADA ZNIKOMY ORYGINALNY PRZEBIEG 12.000 KM DWANAŚCIE TYSIĘCY KILOMETRÓW!! WYSTAWIAM TYLKO FAKTURE VAT 23% - ISTNIEJE MOŻLIWOŚĆ LEASINGU OPERACYJNEGO ORAZ ODLICZENIE PEŁNEGO PODATKU VAT! * AU</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volvo-xc-90-ID6HN1do.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volvo XC 90 B5 D AWD Ultimate Bright</td>
+      <td>2023</td>
+      <td>59 000 km</td>
+      <td>269900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Szanowny Kliencie, Prosimy o kontakt telefoniczny przed planowanym przyjazdem do naszej firmy w celu sprawdzenia dostępności pojazdu. ─────── KONTAKT ───────── Grzegorz Kędzierski- Doradca Klienta ☎ Telefon kontaktowy: Oferta dotyczy: Volvo XC90 2.0 B5 D AWD Ultimate Bright 7 osobowy ✓ Bezwypadkowy ✓ Oryginalny lakier ✓ 2 kluczyki ✓ Wersja 7 osobowa ✓ Historia serwisowa ✓ Faktura VAT 23% ✓ Dostępne finansowanie leasing / kredyt Kolor: Platinum -Grey Metallic - szary metalik ─────────────────────</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volvo-xc-90-ID6HN10Y.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volvo XC 90 B5 D AWD Ultimate Bright</td>
+      <td>2022</td>
+      <td>59 000 km</td>
+      <td>259900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Szanowny Kliencie, Prosimy o kontakt telefoniczny przed planowanym przyjazdem do naszej firmy w celu sprawdzenia dostępności pojazdu. ─────── KONTAKT ───────── Grzegorz Kędzierski- Doradca Klienta ☎ Telefon kontaktowy: Oferta dotyczy: Volvo XC90 2.0 B5 D AWD Ultimate Bright 7 osobowy ✓ Bezwypadkowy ✓ Oryginalny lakier ✓ 2 kluczyki ✓ Wersja 7 osobowa ✓ Historia serwisowa ✓ Faktura VAT 23% ✓ Dostępne finansowanie leasing / kredyt Kolor: Savile-Grey Metallic - szary metalik ────────────────────────</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/skoda-superb-ID6HN21R.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Skoda Superb 2.0 TDI SCR L&K DSG</td>
+      <td>2022</td>
+      <td>94 400 km</td>
+      <td>79900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, Samochód jest w idealnym stanie, więcej zdjęć i informacji proszę pisać wyłącznie na mój adres e-mail: info@alphabet-de.com Whatsapp: Proszę podać model samochodu. Dziękuję bardzo !</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/toyota-c-hr-ID6HN12D.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Toyota C-HR 1.8 Hybrid Style</td>
+      <td>2024</td>
+      <td>22 700 km</td>
+      <td>124900.00</td>
+      <td>Hybryda</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>TOYOTA CHR 1.8 HSD 140KM wersja STYLE Silnik 1.8 o mocy 140KM Skrzynia biegów: Automatyczna Rok produkcji 2024 Przebieg: 22700 tys.km. Samochód zakupiony w polskim salonie pochodzący z polskiej sieci dealerskiej 2024 C-HR HSD STYLE 1.8 Hybrid 140 KM 5-drzwiowy SUV Tkanina czarna 1 właściciel Auto zawsze serwisowane w ASO Toyoty Gwarancja do 07.2027 - niskie spalanie 6l/100km - kupujący zwolniony z podatku PCC - atrakcyjna forma finansowania w Toyota Bank Sprawdź szczegółowe elementy wyposażenia</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-v-ID6HN1Xg.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Mercedes-Benz Klasa V</td>
+      <td>2019</td>
+      <td>90 000 km</td>
+      <td>140900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, Samochód jest w idealnym stanie, więcej zdjęć i informacji proszę pisać wyłącznie na mój adres e-mail: info@alphabet-de.com Whatsapp: Proszę podać model samochodu. Dziękuję bardzo !</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/ford-escape-ID6HN1xl.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Ford Escape</td>
+      <td>2022</td>
+      <td>89 000 km</td>
+      <td>74900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Sprzedam Ford Escape SE z 2022 roku – amerykański odpowiednik Kugi, z napędem na cztery koła (AWD) i ekonomicznym silnikiem 1.5 EcoBoost połączonym z automatyczną skrzynią biegów. Samochód ma aktualnie 89 000 km, jest zarejestrowany w Polsce, ubezpieczony i w 100% gotowy do jazdy. Auto sprowadzone zostało z USA pod koniec 2024 roku, do użytku prywatnego – nie jest to pojazd handlowy z komisu. Stan techniczny i historia: Delikatnie uszkodzone tylne lewe drzwi – zostały wymienione na oryginalne, w</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/toyota-proace-verso-ID6HCmFd.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Toyota Proace Verso</td>
+      <td>2023</td>
+      <td>74 429 km</td>
+      <td>188000.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Carolina Car Company to miejsce gdzie Twoje marzenia o pewnym i bezawaryjnym aucie staną się rzeczywistością! Co nas wyróżnia? Oto kilka powodów dla których warto nas odwiedzić: Auta tylko z polskich salonów ze sprawdzoną historią. Nasi klienci dokładnie wiedzą co kupują przez precyzyjne recenzowanie pojazdów przez naszych doświadczonych doradców. Szczerość wobec klienta jest u nas najwyższym priorytetem! Certyfikat Toyota Pewne Auto. Nasze samochody są w pełni sprawdzone technicznie jak i wizua</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volkswagen-garbus-ID6HBFLu.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volkswagen Garbus</td>
+      <td>1972</td>
+      <td>80 000 km</td>
+      <td>5500.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Klasyk do renowacji Wyrejestrowany w 2024 roku z możliwością ponownej rejestracji Śląsk</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/bmw-x7-ID6HGjyK.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>BMW X7</td>
+      <td>2021</td>
+      <td>130 000 km</td>
+      <td>280000.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Sprzedam BMW X7 4.0d z silnikiem Diesel Silnik o pojemności 3.0 , 6-cylindrów, 340 KM (bardzo oszczędny - licznik zużycia paliwa nie zerowany od zakupu auta wskazuje zużycie 9,1 litr/100 km) Auto w kolorze Black Carbon (dostępny tylko z pakietem wizualnym M) Tapicerka BMW Individual Merino Tartufo o rozszerzonym zakresie Auto bezwypadkowe (wszystkie elementy posiadają oryginalny lakier), zadbane, serwisowane. Auto w najbogatszej wersji wyposażenia, na które składa się m.in.: - Wersja 6-cio miejs</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/skoda-superb-ID6HN226.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Skoda Superb 1.4 TSI Plug-In Hybrid Style DSG</td>
+      <td>2020</td>
+      <td>88 134 km</td>
+      <td>59900.00</td>
+      <td>Hybryda Plug-in</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, Samochód jest w idealnym stanie, więcej zdjęć i informacji proszę pisać wyłącznie na mój adres e-mail: info@alphabet-de.com Whatsapp: Proszę podać model samochodu. Dziękuję bardzo !</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volkswagen-passat-ID6HN1y9.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volkswagen Passat 2.0 TDI 4Mot Elegance DSG</td>
+      <td>2021</td>
+      <td>107 000 km</td>
+      <td>88000.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Volkswagen Passat В 8 2,0 tdi 200km 4Motion DSG, Salon Polska, Bezwypadkowy ,Elegance Auto jest w perfekcyjnym stanie, zarówno technicznym jak i wizualnym – wygląda jak nowe, bez żadnych śladów zużycia Bezwypadkowy, 100% oryginalny lakier Auto serwisowane w ASO VIN&nbsp; WVWZZZ3CZNE028121 Data 1 rejestracji&nbsp; 21 01 2022 Numer rejestracyjny: WM0295V Silnik: 2.0 TDI&nbsp; 200KM Rok produkcji: 2021 Kraj pochodzenia: Polska Przebieg: 107 000 km Bezwypadkowy ! Skrzynia: Automatyczna DSG Wyposażen</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volkswagen-multivan-ID6HN213.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volkswagen Multivan 2.0 TDI L1 Highline 4Motion DSG</td>
+      <td>2021</td>
+      <td>144 342 km</td>
+      <td>129900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, Samochód jest w idealnym stanie, więcej zdjęć i informacji proszę pisać wyłącznie na mój adres e-mail: info@alphabet-de.com Whatsapp: Proszę podać model samochodu. Dziękuję bardzo !</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6HN13x.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Mercedes-Benz GLC</td>
+      <td>2023</td>
+      <td>43 254 km</td>
+      <td>269900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Prezentowany egzemplarz: Mercedes-Benz GLC 300d 4matic AMG Sprzedaż w oparciu o: Faktura VAT 23% Lokalizacja: Salon Emil Frey Select ul. Puławska 34 05-500 Piaseczno. CENA: 269 900 zł brutto Wyposażenie: 00U Usługi zdalnego dostępu 01U Mercedes-Benz Connect - usługi nawigacyjne 04U 180-stopniowy widok z przodu do jazdy w terenie 100A Skóra 14U Pakiet integracji smartfona 16B Instrukcja obsługi i książka obsługi - polski 16U Integracja smartfona Apple CarPlay 17U Integracja smartfona Android Auto</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6HIIOn.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volkswagen Golf 2.0 TDI SCR DSG Life</td>
+      <td>2022</td>
+      <td>107 796 km</td>
+      <td>71900.01</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>VW Golf 2.0 TDI 115 KM, DSG 7, wersja wyposażenia Life Samochód zakupiony w Polskim salonie w 2022 roku I właściciel, regularnie serwisowany w ASO, pełna historia serwisowa Ostatni przegląd serwisowy wykonany w kwietniu 2025, przy przebiegu 95 567 km Sprzedaż na podstawie faktury VAT 23%, kupujący zwolniony z podatku 2%. Możliwość zakupu w leasingu, pomagam w załatwieniu formalności na preferencyjnych warunkach. Cena netto 58 455 PLN Cena brutto 71 900 PLN Auto z bogatym wyposażeniem: Reflektory</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/mclaren-inny-ID6HoC6S.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>McLaren Inny</td>
+      <td>2024</td>
+      <td>9 520 km</td>
+      <td>1950000.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Sprzedam mój największy błąd motoryzacyjny i biznesowy - samochód marki McLaren 750s Spider. Auto wystawiam jako uszkodzone, ponieważ zgodnie z regulaminem serwisu otomoto samochód, w którym nie działa bądź działa wadliwie tyle rzeczy co w moim egzemplarzu jest samochodem uszkodzonym. McLaren został kupiony u polskiego dealera marki. Odebrany w salonie polskiego dealera marki. Przez pierwszy rok użytkowania auto było ponad 170 dni w serwisie z powodu najróżniejszych usterek. Chciałbym napisać, ż</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/honda-jazz-ID6HLa4t.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Honda Jazz 1.3i VTEC Comfort (ADAS/Honda Connect+)</td>
+      <td>2019</td>
+      <td>135 000 km</td>
+      <td>39000.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Auto po leasingu,użytkowany przez jednego właściciela .Oszczędny i wygodny samochód ,bezwypadkowy ,serwisowany w salonie ,ubezpieczony i po przeglądzie technicznym .Zamontowany hak .</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volkswagen-tiguan-ID6HN1u6.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volkswagen Tiguan 2.0 TDI DPF 4Motion Life</td>
+      <td>2009</td>
+      <td>184 000 km</td>
+      <td>30500.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam Samochód w stanie bardzo dobrym użytkowany przez kobietę od 5 lat VW TIGUAN 2,0TDI napęd 4x4 skrzynia manualna Auto bezwypadkowe Wszystkie serwisy wymiany robione na czas Rozrząd wymieniony 28 tys km temu Bardzo zadbany model Sprzedaż prywatna umowa kupna Więcej inf tylko telefonicznie</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/kia-optima-ID6HN1gf.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Kia Optima Sportagon 2.0 CVVL Automatik Vision</td>
+      <td>2018</td>
+      <td>72 500 km</td>
+      <td>65900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>WITAM WSZYSTKICH ZAINTERESOWANYCH KIA OPTIMA sprowadzony z Niemiec zarejestrowany w Polsce koszt przerejestrowania 66,50 zł faktura vat marża ROK PRODUKCJI 2018 2.0 BENZYNA 163 KM Możliwość sprawdzenia samochodu na stacji diagnostycznej lub ASO Jesteśmy bezpośrednim importerem tego auta z Niemiec, bez pośrednictwa. Dla kupującego wystawiona będzie faktura zwalniająca z podatku od wzbogacenia. Wystarczy jedynie udać się do wydział komunikacji i przerejestrować samochód. 100 % oryginalny przebieg</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/opel-zafira-ID6HN1nF.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Opel Zafira 1.8 Family</td>
+      <td>2011</td>
+      <td>246 000 km</td>
+      <td>13900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Opel Zafira 1.8 benzyna 2011 rok Samochód siedmio osobowy Oryginalnie przyciemnione szyby z tyłu i boczne Samochód w stanie bardzo dobrym Przebieg 246 tyś kilometrów Niedawno wymieniony rozrząd, całe hamulce przód i tył oraz serwis oleju. Przegląd i ubezpieczenie ważne. Samochód na felgach aluminiowych i letnich oponach, dodatkowo posiada komplet felg stalowych bez opon. Elektryczne szyby i lusterka Klimatyzacja</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/peugeot-407-ID6HC9F9.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Peugeot 407 SW 125 Tendance</td>
+      <td>2007</td>
+      <td>131 500 km</td>
+      <td>10900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>VIN: VF36D6FYC2164-----&gt;3255, Szukasz eleganckiego, dużego sedana do miasta i na trasy, który nie będzie Cię drogo kosztował? Peugeot 407 to idealne połączenie prestiżu, komfortu i rozsądnej ekonomii eksploatacji. Dlaczego to mądry wybór? NIEPOWTARZALNA OKAZJA: BARDZO NISKI PRZEBIEG. Tylko 131 000 km dla rocznika 2007 to niespotykana zaleta! Oznacza to, że zarówno silnik, jak i całe podwozie są w znakomitej kondycji technicznej. Kupujesz auto na lata, bez obaw o kosztowne naprawy związane z w</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/citroen-ds5-ID6HMQPn.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Citroën DS5 HDi 165 Business</td>
+      <td>2012</td>
+      <td>184 000 km</td>
+      <td>29900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Na sprzedaż bogato wyposażony Citroen Ds5 z mocnym i oszczędnym silnikiem 2.0 HDi. Auto z 2012 roku, przebieg 184 tys. km – w pełni sprawne, nie wymaga żadnego wkładu finansowego. Oryginalna powłoka lakiernicza. Citroen w tej wersji to nie tylko praktyczny SUV, ale też fajne auto do jazdy na co dzień i w trasie – sportowy wygląd, wygodne fotele z masażem, świetne nagłośnienie Denon i mnóstwo nowoczesnych dodatków. Najważniejsze wyposażenie: • Klimatyzacja dwustrefowa • Kamera cofania + czujniki</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/ford-focus-ID6HDDYq.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Ford Focus 1.6 SYNC Edition</td>
+      <td>2017</td>
+      <td>150 000 km</td>
+      <td>28900.00</td>
+      <td>Benzyna+LPG</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Do zaoferowania mam bardzo ładnego Focusa z 2017 roku, pierwsza rejestracja w 2018 roku. Auto od 2020 roku użytkowane przez jednego właściciela. Auto z oszczędnym silnikiem 1.6 benzyna, dodatkowo z zamontowaną nstalacjaą gazową. Butla zamontowana w 2020 roku. Pełna dokumentacja na gaz, gaz wbity w dowód Wszystko w aucie sprawne, w zawieszeniu nic nie puka. Silnik równo pracuje na benzynie jak i na gazie. Technicznie auto sprawne, nie wymaga najmniejszego wkładu finansowego. Dodatkowe wyposażenie</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volkswagen-multivan-ID6HN15U.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volkswagen Multivan 2.0 BiTDI L1 Generation SIX 4Motion DSG</td>
+      <td>2022</td>
+      <td>126 000 km</td>
+      <td>184008.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>WITAM SERDECZNIE WSZYSTKICH ZAINTERESOWANYCH OFERTA SKIEROWANA DO FIRM ( MOŻLIWOŚĆ ODLICZENIA PODATKU VAT ) Możliwość zakupu również przez osoby prywatne. Nasza propozycja to : Edycja specjalna Generacji Szóstej VW T6.1 Multivan 2,0 TDI 4MOTION DSG "Generation Six" Wszelkie informacje dotyczące ceny udzielamy telefonicznie. Na samochód wystawiamy pełną fakturę VAT Preferowany kontakt telefoniczny. Prosimy kontaktować się telefonicznie na podane w ogłoszeniu numery. Kontakt przez formularz OTOMOT</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/ford-focus-ID6HMomX.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Ford Focus</td>
+      <td>2016</td>
+      <td>62 200 km</td>
+      <td>117000.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Sprzedam jak w ogłoszeniu Ford Focus RS MK3, 2.3 Ecoboost, egzemplarz 3562 z 34034 wyprodukowanych. Jestem trzecim właścicielem samochodu. Samochód bezwypadkowy. Za czasów pierwszego właściciela miał jakąś delikatną szkodę parkingową a w rok temu zimą uszkodzona została tylna prawa felga i lekko błotnik, usunięte z AC na nowych, oryginalnych częściach. Samochód w bardzo dobrym stanie, zadbany, wszystko w 100% sprawne. Aktualny przebieg to nieco ponad 62 tyś km. Ostani serwis olejowo filtrowy wyk</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/jeep-grand-cherokee-ID6HN142.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Jeep Grand Cherokee ver-3-6-v6-limited</td>
+      <td>2020</td>
+      <td>133 000 km</td>
+      <td>84900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam na sprzedaż bardzo ładny Jeep grand cherokee 3.6 benzyna 2020 rok ,130 tys km , Limited , auto importowane z USA z małą szkodą , układ jezdny poduszki nie uszkodzone , konwersja lamp radia licznika zrobiona , zainteresowane osoby prosze o kontakt pod nr tel , nie odpisuje na wiadomości</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/toyota-c-hr-ID6HN1xb.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Toyota C-HR 1.8 Hybrid Dynamic</td>
+      <td>2021</td>
+      <td>186 200 km</td>
+      <td>64200.00</td>
+      <td>Hybryda</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>A &amp; Z Łódź ul.Franciszkańska 153 tel. - Grzegorz - sprzedaż samochodów !!!!! tel. - Sebastian tel. - Dorota- kredyty, leasingi ,pożyczki leasingowe. Zapraszamy do Nas : Kredyty , leasingi , pożyczki leasingowe na auto w procedurze uproszczonej , zamiany -super warunki finansowanie od 0% wpłaty własnej.!!!!! Leasingi Kredyty bez wychodzenia z domu , Prezentacje samochodów online wideo. Gwarancja: Możliwość Pisemnej gwarancja Techniczna Elite Get Help 12 miesięcy Toyota C-hr 1.8 Benzyna/Hybryd</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/audi-a7-ID6HN11k.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Audi A7 Sportback 3.0 TFSI Quattro S tronic</td>
+      <td>2016</td>
+      <td>152 685 km</td>
+      <td>53900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>2016 Audi A7 Premium Plus 3.0 TFSI - auto zakupione na aukcji - aktualnie w transporcie do Polski Cena: 53 900 zł brutto pod dom w Polsce Po stronie kupującego zostaje tylko akcyza oraz naprawa auta na miejscu. Na życzenie możemy auto naprawić na gotowo w naszym warsztacie. Najważniejsze informacje Rok: 2016 Silnik: 3.0 TFSI V6 333 KM, automat 8hp, quattro Przebieg: 94 875 mil (152 685 km) – udokumentowany raportem Carfax Wersja: Premium Plus / S-line – bardzo bogate wyposażenie Pochodzenie: USA</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/ford-c-max-ID6HMZBk.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Ford C-MAX 1.5 TDCi Titanium</td>
+      <td>2015</td>
+      <td>185 000 km</td>
+      <td>26900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Dzień dobry, Sprzedam zadbanego FORDA C-MAX po liftingu z końca 2015roku z silnikiem 1.5TDCi o mocy 120km + manualna 6-biegowa skrzynia biegów. Jestem pierwszym właścicielem w kraju, posiada oryginalny przebieg i nie wymaga nakładu finansowego °FORD posiada ważne badanie techniczne (06/2026) oraz OC (06/2026). Auto na bieżąco serwisowane i nie wymaga wkładu finansowego. Jeździ naprawdę świetnie, nie zgłasza żadnych błędów czy komunikatów, a całe wyposażenie jest w pełni sprawne. Praca zawieszeni</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/ford-transit-custom-ID6HM72R.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Ford Transit Custom 300 L2H1 Limited (bryg.)</td>
+      <td>2020</td>
+      <td>152 000 km</td>
+      <td>80000.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Ford Transit Custom 9-osobowy • 2020 • 152 000 km • 2.0 Diesel 96 kW FV VAT Samochód w bardzo dobrym stanie technicznym i wizualnym, w pełni sprawny i regularnie serwisowany. Użytkowany jako bus osobowy w rodzinie, zadbany i bezwypadkowy. Idealny do firmy, przewozu osób, szkoły lub jako wygodne auto rodzinne. Stan techniczny: Silnik 2.0 Diesel – moc 96 kW (130 KM), dynamiczny i ekonomiczny Przebieg: 152 000 km – typowy dla auta użytkowanego jako bus 9-osobowy, regularnie serwisowany i w pełni sp</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/peugeot-2008-ID6HN1Mj.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Peugeot 2008 1.5 BlueHDi Allure S&S EAT8</td>
+      <td>2022</td>
+      <td>145 000 km</td>
+      <td>67404.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>PEUGEOT 2008 1.5 DIESEL 130 KM WERSJA ALLURE ✔️ Auto bezwypadkowe ✔️ Samochód serwisowany w ASO ✔️ Bardzo dobry stan techniczny oraz wizualny pojazdu Zajmujemy się kompleksową obsługą klienta. Wszystkie formalności załatwiane są na miejscu i w jednym dniu. ➟ ‼️ Auto objęte pisemną Gwarancją na okres 12 miesięcy ‼️ ➟ Wszystkie formalności kredytowe i leasingowe załatwiamy w jednym dniu Kontakt tel. (Ariel Jabłoński) Posiadam duży, dobrze oświetlony garaż do prezentacji aut, co ułatwi klientowi po</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/ford-transit-custom-ID6HM72R.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Ford Transit Custom 300 L2H1 Limited (bryg.)</td>
+      <td>2020</td>
+      <td>152 000 km</td>
+      <td>80000.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Ford Transit Custom 9-osobowy • 2020 • 152 000 km • 2.0 Diesel 96 kW FV VAT Samochód w bardzo dobrym stanie technicznym i wizualnym, w pełni sprawny i regularnie serwisowany. Użytkowany jako bus osobowy w rodzinie, zadbany i bezwypadkowy. Idealny do firmy, przewozu osób, szkoły lub jako wygodne auto rodzinne. Stan techniczny: Silnik 2.0 Diesel – moc 96 kW (130 KM), dynamiczny i ekonomiczny Przebieg: 152 000 km – typowy dla auta użytkowanego jako bus 9-osobowy, regularnie serwisowany i w pełni sp</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/peugeot-2008-ID6HN1Mj.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Peugeot 2008 1.5 BlueHDi Allure S&S EAT8</td>
+      <td>2022</td>
+      <td>145 000 km</td>
+      <td>67404.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>PEUGEOT 2008 1.5 DIESEL 130 KM WERSJA ALLURE ✔️ Auto bezwypadkowe ✔️ Samochód serwisowany w ASO ✔️ Bardzo dobry stan techniczny oraz wizualny pojazdu Zajmujemy się kompleksową obsługą klienta. Wszystkie formalności załatwiane są na miejscu i w jednym dniu. ➟ ‼️ Auto objęte pisemną Gwarancją na okres 12 miesięcy ‼️ ➟ Wszystkie formalności kredytowe i leasingowe załatwiamy w jednym dniu Kontakt tel. (Ariel Jabłoński) Posiadam duży, dobrze oświetlony garaż do prezentacji aut, co ułatwi klientowi po</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/kia-sportage-ID6HIKFU.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Kia Sportage 1.7 CRDI L 2WD</td>
+      <td>2016</td>
+      <td>171 900 km</td>
+      <td>49999.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Na sprzedaż Kia Sportage z niezawodnym silnikiem 1.7 CRDi (115 KM), od nowości serwisowana w ASO KIA. Samochód użytkowany prywatnie, zadbany, z pełną historią serwisową. Niepalone w środku. Auto bezkolizyjne, w pełni sprawne technicznie. Silnik suchy, skrzynia działa idealnie, zawieszenie bez luzów. Regularnie serwisowane w ASO KIA – pełna dokumentacja do wglądu.</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volkswagen-passat-ID6HN20G.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volkswagen Passat</td>
+      <td>2021</td>
+      <td>150 000 km</td>
+      <td>49900.00</td>
+      <td>Hybryda Plug-in</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, Samochód jest w idealnym stanie, więcej zdjęć i informacji proszę pisać wyłącznie na mój adres e-mail: info@alphabet-de.com Whatsapp: Proszę podać model samochodu. Dziękuję bardzo !</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/opel-corsa-ID6HMH1l.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Opel Corsa 1.2 16V Edition / Active S&S</td>
+      <td>2014</td>
+      <td>93 900 km</td>
+      <td>22800.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>OPEL CORSA wyprodukowana w 2014 roku, użytkowane przez pierwszego właściciela, prywatną osobę! Przebieg auta 94.000 km. Bezwypadkowy Data ważności polisy: 18.10.2026 Okresowe badanie techniczne (ważne do 10.07.2026) Zgadzam się na wizytę w niezależnym serwisie lub SKP. Zapraszam do kontaktu telefonicznego i oględziny w celu zakupu auta. OGLĘDZINY W OSWIETLONYM GARAZU PODZIEMNYM</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volkswagen-passat-ID6HN1xh.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volkswagen Passat 1.5 TSI EVO Elegance</td>
+      <td>2022</td>
+      <td>105 000 km</td>
+      <td>79900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>VOLKSWAGEN PASSAT B8 1.5 TSI 150KM w bogatej wersji wyposażenia z Polskiego Salonu użytkowany od nowości przez jednego właściciela serwisowany na bieżąco tylko w ASO VW posiadam pełną dokumentacje serwisową do wglądu samochód w doskonałym stanie. ***** BEZWYPADKOWY ORYGINALNA-FABRYCZNA POWŁOKA LAKIERNICZA ***** WYSTAWIAMY F VAT 23% cena Brutto do rozsądnej negocjacji na miejscu. W PODANEJ CENIE ROCZNA PISEMNA GWARANCJA TECHNICZNA Wyposażenie; CLIMATRONIC DWUSTREFOWY RADIO z EKRANEM DOTYKOWYM NAV</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/jaguar-xe-ID6HjqcX.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Jaguar XE</td>
+      <td>2020</td>
+      <td>82 500 km</td>
+      <td>73800.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>@@ Zajmujemy się profesjonalną sprzedażą aut używanych, wybieramy tylko zadbane egzemplarze z przejrzystą historią, starając się zawsze przy tym mieć jedną z najlepszych ofert cenowych na rynku @@@ Jaguar XE 20d S rok 2020. Egzemplarz ZAREJESTROWANY W POLSCE, z ważnym przeglądem technicznym oraz ubezpieczeniem OC. Najważniejsze informacje o aucie: 1. Auto po pierwszym właścicielu. Sprowadzone z Belgi i już zarejestrowane w Polsce. 2. Bezwypadkowy egzemplarz. 3. Serwisowany, gotowy do jazdy. Osta</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/ford-s-max-ID6HN1mR.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Ford S-Max 2.5 Hybrid Titanium CVT 7os</td>
+      <td>2022</td>
+      <td>178 000 km</td>
+      <td>74800.00</td>
+      <td>Hybryda</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>A &amp; Z Łódź Plac z samochodami : adres -Łódź ul Franciszkańska 153 tel. - Grzegorz - sprzedaż samochodów !!!!! tel. - Sebastian tel. - Dorota- kredyty, leasingi ,pożyczki leasingowe. Zapraszamy do Nas : Kredyty , leasingi , pożyczki leasingowe na auto w procedurze uproszczonej , zamiany -super warunki finansowanie od 0% wpłaty własnej.!!!!! Leasingi Kredyty bez wychodzenia z domu , Prezentacje samochodów online wideo. Gwarancja: Możliwość Pisemnej gwarancja Techniczna Elite Get Help 12 miesię</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/hyundai-tucson-ID6HN1nW.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Hyundai Tucson</td>
+      <td>2005</td>
+      <td>230 000 km</td>
+      <td>10000.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/land-rover-range-rover-velar-ID6HN0ZS.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Land Rover Range Rover Velar D200 Dynamic SE</td>
+      <td>2025</td>
+      <td>10 000 km</td>
+      <td>352600.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Range Rover Velar MY26 2.0D TD4 204 PS AWD Auto Dynamic SE Rok produkcji: 2025 Lakier: Santorini Black - lakier niemetalizowany Fotele: Siedzenia ze skóry grained w kolorze Ebony z wnętrzem Ebony z pakietem skórzanym oraz podsufitką Morzine Ebony Doradca ds. sprzedaży samochodów Mateusz Wilk tel. Adam Zdunek tel. Jakub Staliga Tel. Alan Janiszewski Tel. Karolina Zięba Tel. VIN: SALYA2BN2TA817384 Nasz salon Jaguar Land Rover znajduje się w Katowicach, przy al. Roździeńskiego 182. Lokalizacja salo</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/renault-scenic-ID6HN1kg.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Renault Scenic 1.5 dCi Life</td>
+      <td>2018</td>
+      <td>178 300 km</td>
+      <td>42000.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Zadbany, garażowany samochód. Właściciel niepalący. Polecam dla rodzin z dziećmi - wygodny, komfortowy, ekonomiczny. Stan techniczny oceniam jako bardzo dobry. Auto nie wymaga żadnego wkładu. Zapraszam do kontaktu.</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-e-ID6HJOSz.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Mercedes-Benz Klasa E 320 CDI Avantgarde</td>
+      <td>2003</td>
+      <td>271 457 km</td>
+      <td>24900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, na sprzedaż Mercedes E klasa W211 z najlepszą jednostką 3.2 diesiel R6 pod względem osiągów, awaryjności i spalaniem paliwa (6 cylindrowa rzędówka). Auto jest bez pneumatycznego zawieszenia. Auto pochodzi z Polskiego Salonu. W moich rękach od 2019r. kupiony od pierwszego właściciela z przebiegiem 190tys. km użytkowany i serwisowany co 10-12 tyś. km w zaprzyjaźnionym warsztacie w Rzgowie gdzie głównie specjalizują się w mercedesie. Posiadam 2 kluczyki i drugi komplet opon. Auto obecnie na</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/skoda-kodiaq-ID6HN24d.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Skoda Kodiaq 2.0 TDI 4x2 Selection DSG</td>
+      <td>2025</td>
+      <td>1 000 km</td>
+      <td>129900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, Samochód jest w idealnym stanie, więcej zdjęć i informacji proszę pisać wyłącznie na mój adres e-mail: info@alphabet-de.com Whatsapp: Proszę podać model samochodu. Dziękuję bardzo !</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/toyota-auris-ID6HN0WF.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Toyota Auris 2.0 D-4D Executive</td>
+      <td>2014</td>
+      <td>179 400 km</td>
+      <td>32900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Dzień dobry Mam do zaoferowania bardzo ładną bogato wyposażoną Toyotę z dynamicznym a zarazem oszczędnym i bezawaryjnym dwólitrowym silnikiem diesla.Auto bezwypadkowe żaden element nie był naprawiany ponownie lakierowany.Bez grama rdzy.Przebieg niski udokumentowany fakturami do samego końca.Środek czysty zadbany jak nowy.Samochód na żywo robi wrażenie.Jest po opłatach wystawiam faktura vat-marża możliwość sprawdzenie Auta na stacji diagnostycznej. Można wracać na kołach.Dla zainteresowanych poda</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6HN1jO.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Mercedes-Benz Klasa C 300 9G-TRONIC AMG Line</td>
+      <td>2019</td>
+      <td>65 630 km</td>
+      <td>95900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam Na sprzedaż prywatny samochód Mercedes c klasa 300 hybryda z rynku europejskiego. Sprowadzony rok temu używany sporadycznie jako trzeci samochód. Samochód posiada nowe opony zimowe, przeprowadzony był niedawno pełen serwis olejowy( silnik, skrzynia biegów). Auto w pięknym pakiecie AMG, na 19 cal felgach pakietowych. Wyposażony w radar czołowy, wirtualny kokpit, duża nawigacja, panoramiczny dach, czarna podsufitka, elektryczny hak, podświetlanie ambiente, skóra z alkantara, karbonowe dekory</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/opel-astra-ID6HJsLp.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Opel Astra 1.4 Turbo Active</td>
+      <td>2010</td>
+      <td>188 000 km</td>
+      <td>19800.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Do sprzedania Opel Astra J 1.4T 120km 6 biegowy z hakiem holowniczym. Auto kupiłem od osoby prywatnej w Niemczech i wróciłem osobiście na kołach. Auto odrazu przeszło serwis i ma nowy olej i komplet filtrów. Poprzedni wlasciciel wymienił również tarcze i klocki. Zawieszenie pracuje bardzo dobrze nie słychać żadnych odgłosów. Auto ma kilka małych zadrapań typowych dla kilkunastoletnich, ale lakier jest naprawdę bardzo świeży w wyrazisty. Auto po opłatach celno-skarbowych gotowe do rejestracji. Wy</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6HN0Yx.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volkswagen Golf</td>
+      <td>1998</td>
+      <td>234 000 km</td>
+      <td>10400.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, mam na sprzedaż Golfa 4 generacji z rocznika 1998, samochód przejechał do tej pory 234000 km bez większych problemów, auto zadbane, garażowane, nigdy nie wiedziało zimy, soli, błota, samochód od zawsze w rodzinie, ponieważ najpierw wujek kupił go w Niemczech z salonu następnie mój tata odkupił ten samochód no i ja od momentu zdania prawa jazdy użytkowałem to auto ja, sprzedaje bo chce kupić inny samochód a mam jeszcze dodatkowe 3 więc akurat ten golf nie jest mi potrzebny, samochód w pełn</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/mercedes-benz-glc-ID6HN1a8.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Mercedes-Benz GLC</td>
+      <td>2025</td>
+      <td>13 379 km</td>
+      <td>264900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Prezentowany egzemplarz: Mercedes-Benz GLC 200d 4Matic Sprzedaż w oparciu o: Faktura VAT 23% Lokalizacja: Salon Emil Frey Select ul. Puławska 34 05-500 Piaseczno. CENA: 264 900 zł bruttio Wyposażenie: 00U Usługi zdalnego dostępu 01U Mercedes-Benz Connect - usługi nawigacyjne 04U 180-stopniowy widok z przodu do jazdy w terenie 14U Pakiet integracji smartfona 16U Integracja smartfona Apple CarPlay 17U Integracja smartfona Android Auto 1B3 Moduł komunikacyjny w wersji ECE 21U Dashcam 234 Układ kont</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volvo-v60-ID6HJwCE.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volvo V60 T5 Drive-E Momentum</td>
+      <td>2018</td>
+      <td>76 520 km</td>
+      <td>76100.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Sprzedam Volvo V60 w wersji Cross Country. Jest to wersja z silnikiem T5 z napędem na 4 koła. Pojazd jest w bardzo dobrym stanie wizualnym i technicznym. Ostatnio wymieniony olej wraz ze wszystkimi filtrami oraz tarcze i klocki przód. Do auta posiadam dwa kluczyki oraz dwa komplety opon z 2023 roku (zima i lato) Pełne wyposażenie na OtoMoto Ogłoszenie grzecznościowe. Zapraszam!</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/audi-a6-avant-ID6HMXUC.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Audi A6 Avant</td>
+      <td>2022</td>
+      <td>100 000 km</td>
+      <td>115900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>➫ OFERTA NA POJAZD 142 557 WYSTAWIAMY FV VAT 23% ➫ MOŻLIWOŚĆ ODLICZENIA PEŁNEGO LUB POŁOWY PODATKU VAT PRZY ZAKUPIE NA FIRMĘ MOŻLIWOŚĆ ZAKUPU AUTA W LEASING, PEŁNA FV VAT 23% ➫ PIĘKNY KOLOR QUANTUM GREY SZARA PERŁA + S LINE + PEŁNY 2022 ROK ➫ GWARANCJA PRZEBIEGU ORAZ BEZ WYPADKOWOŚCI AUTA ➫ AUTO SPROWADZONE Z NIEMIEC OD PIERWSZEGO WŁAŚCICIELA 100% BEZWYPADKOWE, NIC NIE MALOWANE, PEŁNY SERWIS W NIEMCZECH NR VIN UDOSTĘPNIAMY NA ŻYCZENIE ▬▬▬▬ ▬▬▬▬ ▬▬▬▬ ▬▬▬▬ ▬▬▬▬ ▬▬▬▬ ▬▬▬▬ ▬▬▬▬ ▬▬▬ Zakup przelew/got</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/opel-insignia-ID6HMYti.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Opel Insignia 2.0 CDTI 4x4 Automatik Sport</td>
+      <td>2012</td>
+      <td>202 288 km</td>
+      <td>37900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Przedmiotem sprzedaży jest bardzo zadbany Opel Insignia A 2.0 CDTI BiTurbo 195 KM 4×4 z 2012 roku. Samochód w doskonałym stanie technicznym i wizualnym, gotowy do jazdy nie wymaga żadnych dodatkowych nakładów finansowych. Auto bezwypadkowe Więcej informacji udzielę telefonicznie</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volvo-xc-60-ID6HN1ao.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volvo XC 60 B4 D Plus Dark</td>
+      <td>2025</td>
+      <td>24 000 km</td>
+      <td>179900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>*** NAJBARDZIEJ POSZUKIWANY KOLOR W VOLVO: VAPOUR GREY !!!!modny, przepiękny, wyjątkowy i praktyczny!!! EWENEMENT ZNALEŹĆ TAKIE AUTO + BEZWYPADKOWE, BEZKOLIZYJNE ! ! !JEDEN PRYWATNY WŁAŚCICIEL W NIEMCZECH -pan doktor!! OKAZJA!!!! AUTA Z KLASĄ - zawsze profesjonalnie i rzetelnie. Serdecznie zapradzimy -zapraszam do zapoznania się z opiniami na temat naszej firmy na google. Ponad 100 pozytywnych opini, uzyskanych na przestrzeni lat, świadczących o wiarygodności firmy oraz wysokiej jakości sprzedaw</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/citroen-c4-picasso-ID6HN1GB.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Citroën C4 Picasso BlueHDi 150 EAT6 Exclusive</td>
+      <td>2016</td>
+      <td>158 500 km</td>
+      <td>41999.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Na sprzedaż Citroën C4 Picasso II z 2016 roku, z dynamicznym i ekonomicznym silnikiem 2.0 HDi 150 KM oraz automatyczną skrzynią biegów. Auto w bardzo dobrym stanie technicznym i wizualnym - zadbane, regularnie serwisowane, użytkowane prywatnie. Świeżo wymieniony kompletny rozrząd. Idealne jako rodzinny samochód – przestronny, wygodny i bogato wyposażony: • Masaże w fotelach kierowcy i pasażera • Radar czytający znaki • Doświetlanie zakrętów • System Apple CarPlay / Android Auto • Asystent parkow</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/ford-transit-custom-ID6HJi8e.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Ford Transit Custom 320 L1H1 Sport (bryg.)</td>
+      <td>2022</td>
+      <td>167 000 km</td>
+      <td>135000.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam. Do sprzedania Ford Transit Custom L1H1 w oryginalnej wersji SPORT 170KM. Samochód jest w 100% bezwypadkowy i na bieżąco serwisowany w ASO, ostatni przegląd przy przebiegu 160 tys. Samochód bogato wyposażony m.in. w: - podgrzewane fotele - elektrycznie sterowany fotel kierowcy - tempomat adaptacyjny - kamerę cofania - światła LED przód i tył - drzwi przesuwne z dwóch stron - felgi aluminiowe 17 cali - komplet opon zimowych w bardzo dobrym stanie Podana cena jest ceną brutto, na samochód wy</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/fiat-panda-ID6HN16n.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Fiat Panda 1.2 Emotion</td>
+      <td>2009</td>
+      <td>193 000 km</td>
+      <td>11900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>FIAT PANDA z 2009 roku – ekonomiczne i niezawodne auto miejskie, idealne do codziennego użytkowania. Samochód sprowadzony, świeżo zarejestrowany w Polsce. Stan techniczny bardzo dobry, wnętrze zadbane, gotowy do jazdy. Data pierwszej rejestracji: 03.12.2009 Klimatyzacja ABS – system zapobiegający blokowaniu kół Poduszki powietrzne kierowcy i pasażera oraz boczne ISOFIX – mocowania fotelika dziecięcego Elektryczne szyby przednie Wspomaganie kierownicy (CITY) Radio Światła "Follow Me Home" Wystawi</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/audi-a4-limousine-ID6HHyM1.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Audi A4 Limousine</td>
+      <td>2001</td>
+      <td>299 416 km</td>
+      <td>7380.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Sprzedam audii a4 b6 2.0 benzyna 131km wszystko wymienione na czas garażowany 2 komplety koł na alusach letnie i zimowe 2 właściciel w Polsce</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/ford-kuga-ID6HN0XM.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Ford Kuga S 2.0 TDCi 4x4 Editionsmodell</td>
+      <td>2012</td>
+      <td>212 000 km</td>
+      <td>34500.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>FORD KUGA – Oferuję przestronnego SUV-a z 2012 roku, importowanego z Niemiec zakupionego od prywatnej osoby , w wersji S 2.0 TDCi 4x4. Samochód wyróżnia się napędem na cztery koła oraz bogatym wyposażeniem, zapewniając komfort i bezpieczeństwo podczas każdej podróży. Data pierwszej rejestracji: 8 grudnia 2012 5 drzwi, 5 miejsc Automatyczna klimatyzacja dwustrefowa Skórzana tapicerka i sportowe fotele przednie Podgrzewane fotele przednie Szklany dach panoramiczny Tempomat i czujniki deszczu Przed</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/jeep-commander-ID6HFM3u.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Jeep Commander 5.7 V8 HEMI Automatik Limited</td>
+      <td>2007</td>
+      <td>264 078 km</td>
+      <td>38500.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Sprzedam ekskluzywnego Jeepa Commandera z 2007 roku napędzanego legendarnym silnikiem 5.7 HEMI Samochód w bardzo bogatej konfiguracji wyposażeniowej, pojazd w pełni sprawny technicznie i wolny od jakichkolwiek błędów na desce rozdzielczej, po kompleksowym serwisie obejmującym gruntowną regenerację zawieszenia (nowe wahacze, łączniki stabilizatora, komplet gum) oraz wymianę wszystkich płynów eksploatacyjnych wraz z olejem i filtrami, dzięki czemu gotowy jest do bezproblemowej i dynamicznej eksplo</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/ford-s-max-ID6HN13h.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Ford S-Max 2.0 Champions Edition</td>
+      <td>2010</td>
+      <td>199 000 km</td>
+      <td>22999.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>✓ ☎ *** +48 577 ** 884 **565 *** ☎ ✓ SAMOCHÓD SPROWADZONY Z NIEMIEC ✓ PO WSZYSTKICH OPŁATACH CELNO SKARBOWYCH ✓ FAKTURA VAT-Marża - Kupujący zwolniony z podatku 2% ✓ ZAPEWNIAMY TRANSPORT DO KLIENTA NA DOGODNYCH WARUNKACH!!! ✓ ATRAKCYJNE FINANSOWANIE RATY - KREDYT - LEASING ✓ Możliwość zakupu z GWARANCJĄ Vip Gwarant od 3 do 24 miesięcy ✓ Samochód bezwypadkowy , sprawny technicznie , zadbany ✓ Możliwość sprawdzenia na stacji diagnostycznej ✓ Oględziny możliwe tylko po wcześniejszym kontakcie telef</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/dodge-journey-ID6HN1Jy.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Dodge Journey 2.4 SE</td>
+      <td>2011</td>
+      <td>268 650 km</td>
+      <td>24900.00</td>
+      <td>Benzyna+LPG</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>UWAGA. KONTAK TEL: ZAPRASZAMY DO NAJWIĘKSZEGO KOMISU W WOJEWÓDZTWIE ŚWIETOKRZYSKIM U NAS ZNAJDZIESZ AUTO SKROJONE NA TWOJĄ MIARE - W CIĄGŁEJ OFERCIE OKOŁO 350 AUT!!!!! Witamy i zapraszamy do naszego Salonu Samochodowego w OSTROWCU ŚWIĘYOKRZYSKIM mieszczącego się przy UL. LAS RZECZKI 10. Zachęcamy do zapoznania się z naszą ofertą. Posiadamy w ciągłej sprzedaży około 350 aut. * *Samochód z pisemną gwarancją techniczną 12 miesięcy* * * * VIP GWARANT - to najlepsza gwarancja na rynku samochodów używ</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/citroen-c3-ID6HN17W.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Citroën C3 1.6 BlueHDi Shine S&S</td>
+      <td>2015</td>
+      <td>193 000 km</td>
+      <td>18900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Citroen C3 II z silnikiem 1,6 HDI z przebiegiem 193000 km w wersji po lifcie z ledami. - SAMOCHOD PO WYMIANIE ROZRZĄDU przy przebiegu 181842km - NOWE OPONY - ZAREJESTROWANY W POLSCE - TABLET - KLIMATYZACJA - PARKTRONIC TYŁ - CHROMOWANE LUSTERKA - CHROMOWANE LISTWY - LEDY SAMOCHÓD BARDZO ZADBANY.</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6HN13V.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Mercedes-Benz Klasa C</td>
+      <td>2025</td>
+      <td>11 530 km</td>
+      <td>179900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Prezentowany egzemplarz: Mercedes-Benz C 200 Sprzedaż w oparciu o: Faktura VAT23% Lokalizacja: Salon Emil Frey Select ul. Puławska 34 05-500 Piaseczno. CENA: 179 900zł brutto Wyposażenie: 00U Usługi zdalnego dostępu 01U Mercedes-Benz Connect - usługi nawigacyjne 14U Pakiet integracji smartfona 16B Instrukcja obsługi i książka obsługi - polski 16U Integracja smartfona Apple CarPlay 17U Integracja smartfona Android Auto 235 Aktywny asystent parkowania 243 Aktywny asystent pasa ruchu (kamera) 249 L</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/dodge-journey-ID6HN1Jy.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Dodge Journey 2.4 SE</td>
+      <td>2011</td>
+      <td>268 650 km</td>
+      <td>24900.00</td>
+      <td>Benzyna+LPG</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>UWAGA. KONTAK TEL: ZAPRASZAMY DO NAJWIĘKSZEGO KOMISU W WOJEWÓDZTWIE ŚWIETOKRZYSKIM U NAS ZNAJDZIESZ AUTO SKROJONE NA TWOJĄ MIARE - W CIĄGŁEJ OFERCIE OKOŁO 350 AUT!!!!! Witamy i zapraszamy do naszego Salonu Samochodowego w OSTROWCU ŚWIĘYOKRZYSKIM mieszczącego się przy UL. LAS RZECZKI 10. Zachęcamy do zapoznania się z naszą ofertą. Posiadamy w ciągłej sprzedaży około 350 aut. * *Samochód z pisemną gwarancją techniczną 12 miesięcy* * * * VIP GWARANT - to najlepsza gwarancja na rynku samochodów używ</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/citroen-c3-ID6HN17W.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Citroën C3 1.6 BlueHDi Shine S&S</td>
+      <td>2015</td>
+      <td>193 000 km</td>
+      <td>18900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Citroen C3 II z silnikiem 1,6 HDI z przebiegiem 193000 km w wersji po lifcie z ledami. - SAMOCHOD PO WYMIANIE ROZRZĄDU przy przebiegu 181842km - NOWE OPONY - ZAREJESTROWANY W POLSCE - TABLET - KLIMATYZACJA - PARKTRONIC TYŁ - CHROMOWANE LUSTERKA - CHROMOWANE LISTWY - LEDY SAMOCHÓD BARDZO ZADBANY.</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-c-ID6HN13V.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Mercedes-Benz Klasa C</td>
+      <td>2025</td>
+      <td>11 530 km</td>
+      <td>179900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Prezentowany egzemplarz: Mercedes-Benz C 200 Sprzedaż w oparciu o: Faktura VAT23% Lokalizacja: Salon Emil Frey Select ul. Puławska 34 05-500 Piaseczno. CENA: 179 900zł brutto Wyposażenie: 00U Usługi zdalnego dostępu 01U Mercedes-Benz Connect - usługi nawigacyjne 14U Pakiet integracji smartfona 16B Instrukcja obsługi i książka obsługi - polski 16U Integracja smartfona Apple CarPlay 17U Integracja smartfona Android Auto 235 Aktywny asystent parkowania 243 Aktywny asystent pasa ruchu (kamera) 249 L</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/mini-cooper-ID6HN1oq.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>MINI Cooper D</td>
+      <td>2015</td>
+      <td>200 400 km</td>
+      <td>23900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Mini Cooper D 1.5 Diesel z niezawodnym silnikiem BMW na łańcuchu, przebieg 200 tys km. Auto zadbane, ładnie utrzymane, przygotowane do jazdy — na zimowych oponach, czyste i w pełni sprawne. Bogate wyposażenie: panorama z szyberdachem, podgrzewane fotele, ogrzewana przednia szyba oraz fabryczne ambient light, które nadaje wnętrzu nowoczesny i efektowny klimat. Samochód ekonomiczny, dynamiczny i bardzo przyjemny w prowadzeniu; jedyny mankament to niewielka wgniotka na przednich lewych drzwiach. Wi</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/hyundai-santa-fe-ID6HN1WK.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Hyundai Santa Fe</td>
+      <td>2021</td>
+      <td>55 774 km</td>
+      <td>100000.00</td>
+      <td>Hybryda Plug-in</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, Samochód jest w idealnym stanie, więcej zdjęć i informacji proszę pisać wyłącznie na mój adres e-mail: info@alphabet-de.com Whatsapp: Proszę podać model samochodu. Dziękuję bardzo !</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/citroen-berlingo-ID6HN1aA.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Citroën Berlingo 1.6 HDi 90 FAP Multispace</td>
+      <td>2010</td>
+      <td>188 000 km</td>
+      <td>21900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Do zaoferowania mam bardzo ładnego Citroena Berlingo z 2010 roku. Auto z jednym z lepszych silników 1.6 HDI o mocy 90 KM. Auto bez wadliwego filtra DPF I dwumasy!! Auto wizualnie utrzymane w bardzo dobrym stanie. Zero oznak korozji, ładny lakier. Technicznie auto sprawne w zawieszeniu nic nie puka. Wszystko w aucie sprawne!! Dodatkowe wyposażenie WSPOMAGANIE KIEROWNICY KLIMATYZACJA ABS PODUSZKI POWIETRZNE ELEKTRYCZNE SZYBY ELEKTRYCZNE LUSTERKA RADIO CENTRALNY ZAMEK CZUJNIKI PARKOWANIA HAK DWA KL</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/audi-rs6-ID6HfBMB.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Audi RS6</td>
+      <td>2025</td>
+      <td>20 km</td>
+      <td>679900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Szanowni Państwo, Zapraszamy do nowego salonu AUDI CENTRUM WARSZAWA OKĘCIE, mieszczącego się tuż obok warszawskiego lotniska. U nas mogą Państwo w komfortowych warunkach, zgodnych z najnowszymi standardami marki AUDI, stać się właścicielami nowego samochodu bez czekania. Oferujemy ponad 500 nowych samochodów dostępnych od ręki. Audi Centrum Warszawa Okęcie ul. Sekundowa 1B 02-178 Warszawa Dział Sprzedaży Audi Ekspert Audi Sport : Igor Guszkowski Telefon: e-mail: igor.guszkowski(at)porscheinterau</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/hyundai-veloster-ID6HN1Kn.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Hyundai Veloster 1.6 Premium</td>
+      <td>2013</td>
+      <td>116 156 km</td>
+      <td>29999.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Na sprzedaż HYUNDAI VELOSTER z 2013 roku – sportowe coupe o niepowtarzalnym designie i dynamicznym charakterze. Auto sprowadzone, gotowe do jazdy, w bardzo dobrym stanie technicznym i wizualnym. Idealny wybór dla osób szukających oryginalności, komfortu oraz bogatego wyposażenia w rozsądnej cenie. Pierwsza rejestracja: 25.03.2013 Rok produkcji 2013 Bardzo niski i udokumentowany przebieg 116 Tkm !!! Pełna dokumentacja serwisowa - wraz z rachunkami Silnik 1.6 benzyna GDi o Mocy 140 KM Skrzynia man</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volvo-s60-ID6HJQl1.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volvo S60</td>
+      <td>2017</td>
+      <td>100 000 km</td>
+      <td>49700.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Volvo S60 2.0 D 100 000 km • Stan idealny! Możliwość zamiany na młodszy model, tylko diesel, ewentualnie ciągnik siodłowy, naczepa. Na sprzedaż Volvo S60 z 2017 roku samochód dla osób, które cenią sobie połączenie sportowego stylu, komfortu i niezawodności. Auto w doskonałym stanie technicznym i wizualnym, z przebiegiem tylko 100 000 km. Bezwypadkowe, regularnie serwisowane, użytkowane prywatnie. Auto bezwypadkowe, zadbane, nie wymaga żadnego wkładu finansowego. Silnik, skrzynia i zawieszenie pr</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/mercedes-benz-klasa-v-ID6HN1RM.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Mercedes-Benz Klasa V</td>
+      <td>2017</td>
+      <td>144 872 km</td>
+      <td>80900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, Samochód jest w idealnym stanie, więcej zdjęć i informacji proszę pisać wyłącznie na mój adres e-mail: info@alphabet-de.com Whatsapp: Proszę podać model samochodu. Dziękuję bardzo !</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/mini-countryman-ID6HDJM4.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>MINI Countryman C Favoured Trim</td>
+      <td>2024</td>
+      <td>10 000 km</td>
+      <td>167900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Autoryzowany Partner MINI Polska – MINI Dynamic Motors Prezentuje dostępny samochód młody używany MINI Countryman C – Gotowy do odbioru. Cena proponowana przez Dealera - 167 900 zł - Zapytaj Doradcę o więcej szczegółów! Leasing MINI Comfort Lease: - Opłata wstępna 26.5% - 40 951,22zł netto - Wysokość Raty: 937,27zł netto - Umowa na 24 miesiące! MINI Countryman C 170 KM mHEV - Samochód Demonstracyjny Dealera 2024 dostępny Od Ręki! Lakier – Nanuq White Tapicerka – Vescin Dark Petrol tkanina / skór</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/skoda-octavia-ID6HN11S.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Skoda Octavia 2.0 TDI Style DSG</td>
+      <td>2022</td>
+      <td>177 316 km</td>
+      <td>70899.99</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Škoda Octavia Combi 2.0 TDI 150 KM DSG STYLE | 2022 | Automat | Salon PL | FV 23% AUTO Z GWARANCJĄ W STANDARDZIE HUB CAR Każdy samochód objęty jest możliwością ochrony serwisowej w standardzie dealerskim. Zapytaj o dostępne warianty ochrony rozszerzonej i zaawansowanej. ➫ FAKTURA VAT 23% – ODLICZENIE VAT OD ZAKUPU ➫ ZWOLNIENIE Z PODATKU PCC 2% ➫ Prosimy o potwierdzenie dostępności przed wizytą ──────────────────────────── W HUB CAR oferujemy wyłącznie samochody z pełną dokumentacją, potwierdzoną</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/renault-laguna-ID6HN1Ac.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Renault Laguna 2.0 DCi Initiale</td>
+      <td>2008</td>
+      <td>180 700 km</td>
+      <td>18000.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Sprzedam zadbane Renault Laguna III z 2008 roku w bogatej wersji wyposażenia. Auto prezentuje się bardzo elegancko dzięki jasnej, białej tapicerce, która nadaje wnętrze luksusowego charakteru i sprawia że kabina jest wyjątkowo jasna i przestronna. Samochód w pełni sprawny, regularnie serwisowany, utrzymany w bardzo dobrym stanie. Silnik pracuje równo, skrzynia biegów automatyczna działa płynnie, zawieszenie bez stuków. Gotowe do jazdy, bez konieczności dodatkowych inwestycji. Wnętrze czyste, zad</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/skoda-fabia-ID6HN18h.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Skoda Fabia 1.0 TSI Style</td>
+      <td>2022</td>
+      <td>47 000 km</td>
+      <td>57500.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Skoda Fabia 1.0 TSI 110 KM Nr rej: CTR 58062 VIN: TMBEP6PJ3N4023341 2022 rok produkcji Auto w bardzo dobrym stanie Silnik, skrzynia biegów, napęd i zawieszenie pracują bez zarzutu. Wnętrze bardzo zadbane, bez żadnych przetarć czy pękniętych plastików. Z wyposażenia posiada między innymi: - światła LED - system nawigacji z CarPlay - Bluetooth - alufelgi z oponami zimowymi - systemy bezpieczeństwa - system front assist - system lane assist - podgrzewane fotele przednie - podgrzewana kierownica - p</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/mercedes-benz-cla-ID6HN17m.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Mercedes-Benz CLA</td>
+      <td>2024</td>
+      <td>17 920 km</td>
+      <td>149900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Prezentowany egzemplarz: Mercedes-Benz CLA 180 Sprzedaż w oparciu o: Faktura VAT23% Lokalizacja: Salon Emil Frey Select ul. Puławska 34 05-500 Piaseczno. CENA: 149 900zł brutto Wyposażenie: 00U Usługi zdalnego dostępu 01U Mercedes-Benz Connect - usługi nawigacyjne 14U Pakiet integracji smartfona 16U Integracja smartfona Apple CarPlay 17U Integracja smartfona Android Auto 1B3 Moduł komunikacyjny w wersji ECE 213 Parametryczny układ kierowniczy/ukł. kierowniczy Vario 218 kamera cofania 235 Aktywny</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/audi-a4-avant-ID6HN1s3.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Audi A4 Avant 2.0 TDI DPF clean diesel Ambiente</td>
+      <td>2018</td>
+      <td>167 199 km</td>
+      <td>69900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam, przedmiotem sprzedaży jest * AUDI A4 B9 *LIFT *AMBIENTE * w bogatej wersji wyposażenia !!!! AUTO SPROWADZONE Z NIEMIEC . PISEMNA GWARANCJA PRZEBIEGU AUTA NA FAKTURZE ZAKUPU AUTO PO OPŁATACH CELNO-SKARBOWYCH KOMPLEKSOWO PRZYGOTOWANE DO REJESTRACJI wystarczy zarejestrować na własne nazwisko . KUPUJĄCY ZWOLNIONY Z OPŁATY SKARBOWEJ !!! **AUDI A4 B9 ** *AMBIENTE* ROK PRODUKCJI: 2018.03.09 MODEL: 2018 Silnik : 2.0 TDI (150PS) Skrzynia biegów : MANUALNA 6-cio biegowa Przebieg : 167.199 km (100%</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/citroen-berlingo-ID6HN13H.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Citroën Berlingo 1.6 HDi</td>
+      <td>2014</td>
+      <td>210 000 km</td>
+      <td>19999.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Na sprzedaż Citroen Berlingo, do delikatnych poprawek blacharskich jak na zdjęciach, auto garażowane, zadbane, sprawne, przegląd oraz ubezpieczenie aktualne dodatkowo dwa komplety kół letnie oraz zimowe. Cena do negocjacji</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/skoda-octavia-ID6HJjMo.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Skoda Octavia 1.9 TDI Classic</td>
+      <td>2008</td>
+      <td>283 413 km</td>
+      <td>13000.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Škoda Octavia II FL 1.9 TDI Classic | 105 KM | 2008 | Kombi | Diesel | Manual</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/audi-s3-ID6HN145.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Audi S3 2.0 TFSI Quattro S tronic</td>
+      <td>2013</td>
+      <td>187 200 km</td>
+      <td>78900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Sprzedam Audi S3 8V 2.0 TFSI 315km( downpipe HJS 76mm), automatyczna skrzynia biegów S-tronic, napęd quattro. 187 190km przebieg potwierdzony, soft skrzyni, zwiększone ciśnienie i podniesione ciśnienie na biegu jałowym, przy 182 tyś km wymienione wszystkie oleje, skrzynia, skrzynia kątowa, most i zrobiona dynamiki skrzyni. Felgi Japan Racing JR 37 R19, opony Toyo Proxes Sport plus komplet zimowych. Auto sprowadzone ze Szwajcarii, po delikatnej szkodzie dwóch prawych felg(uderzenie w krawężnik/po</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/citroen-c4-picasso-ID6HN1le.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Citroën C4 Picasso e-HDi 115 Business Class</td>
+      <td>2014</td>
+      <td>242 000 km</td>
+      <td>24900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Sprawne autko, lakier oryginalny, stan techniczny bdb, klimatyzacja sprawna sprzęgło z dwumasą oraz rozrzad wymienione przy 190tys, czyszczony dpf przy 220tys, w moim posiadaniu od 170tys auto gotowe do jazdy badania tech i OC do 8.2026</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volkswagen-caddy-ID6HJBTb.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volkswagen Caddy</td>
+      <td>2024</td>
+      <td>1 km</td>
+      <td>220785.00</td>
+      <td>Hybryda Plug-in</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>AUTORYZOWANY DEALER MARKI VOLKSWAGEN – SAMOCHODY DOSTAWCZE VOLKSWAGEN CENTRUM WROCŁAW VOLKSWAGEN Caddy Maxi Hybryda PlugIn -- Rozstaw osi: 2970 mm -- Silnik: 1,5 l TSI eHybrid EU6 116 KM / łączna moc systemowa 150 KM -- Skrzynia biegów: Automat -- Rok produkcji: 2024 -- Ilość osób: 7 -- Kolor: Golden Green Zielono-zloty metalik cena katalogowa: brutto: 275 237,00 zł netto: 223 769,92 zł najniższa cena z ostatnich 30 dni przed obniżką 220 785,00 zł Wyposażenie standardowe: Asystent unikania koliz</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/skoda-superb-ID6HN16Q.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Skoda Superb 2.0 TSI 4x4 DSG Sportline</td>
+      <td>2019</td>
+      <td>112 000 km</td>
+      <td>65900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Na sprzedaz sporowadzona z Niemiec Skoda Superb w Sportline pierwsza rejestracja maj 2019. Z silnikiem 2.0 tsi o mocy 272 koni, automatyczna skrzynia biegów DSG oraz napęd 4x4. Auto nie groźnie uszkodzone, wszystko widoczne na zdjęciach, technicznie sprawne, wnętrze auta bardzo zadbane. Skoda po opłatach przygotowana do rejestracji. Wystawiam fakturę VAT. Więcej informacji pod telefonem. Możliwy transport.</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/nissan-qashqai-ID6HN1Eo.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Nissan Qashqai 1.6 acenta</td>
+      <td>2014</td>
+      <td>188 200 km</td>
+      <td>29900.00</td>
+      <td>Benzyna+LPG</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>UWAGA. KONTAK TEL: ZAPRASZAMY DO NAJWIĘKSZEGO KOMISU W WOJEWÓDZTWIE ŚWIETOKRZYSKIM U NAS ZNAJDZIESZ AUTO SKROJONE NA TWOJĄ MIARE - W CIĄGŁEJ OFERCIE OKOŁO 350 AUT!!!!! Witamy i zapraszamy do naszego Salonu Samochodowego w OSTROWCU ŚWIĘYOKRZYSKIM mieszczącego się przy UL. LAS RZECZKI 10. Zachęcamy do zapoznania się z naszą ofertą. Posiadamy w ciągłej sprzedaży około 350 aut. UWAGA!! * *Samochód z pisemną gwarancją techniczną 12 miesięcy* * * * VIP GWARANT - to najlepsza gwarancja na rynku samocho</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/peugeot-5008-ID6HN1ru.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Peugeot 5008 BlueHDI 120 EAT6 Stop & Start Allure</td>
+      <td>2018</td>
+      <td>138 000 km</td>
+      <td>65500.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>PEUGEOT 5008 2.0 DIESEL 150 KM WERSJA 7-OSOBOWY ✔️ Auto bezwypadkowe ✔️ Samochód serwisowany w ASO ✔️ Drugi właściciel Gwarancja GetHelp to: • Najlepiej oceniana firma gwarancyjna w Polsce • Najszybszy proces obsługi Klientów i likwidacji awarii • Największa sieć ponad 1500 współpracujących warsztatów • Indywidualny konsultant dostępny 24/7 przez 365 dni w rok Wybierz samochód z Gwarancją GetHelp , którą poleca 98% Klientów i zyskaj: • Całodobową obsługę 24 godziny na dobę • Spokój dzięki szybki</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6HJTsG.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>BMW Seria 3 328i xDrive Luxury Line</td>
+      <td>2014</td>
+      <td>146 513 km</td>
+      <td>49999.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>proszę o kontakt w sprawie auta poprzez wiadomości otomoto. Jestem na wyjeździe za granica do dnia 4 grudnia. Witam, na sprzedaż mam auto które sprowadziłem 2.5 roku temu z USA dla siebie. jak Auto wyglądało w stanach można sobie sprawdzić wpisując vin w wyszukiwarce. Auto przyjechalo z przebiegiem 110000km, na chwilę obecną jest 146500km i ciągle rośnie. Zaraz po sprowadzeniu wymieniony rozrząd i napęd pompy oleju, zrobiony serwis olejowy. W niedawnym czasie wymienione zostało: -olej w skrzyni</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/ford-mondeo-ID6HN10i.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Ford Mondeo 2.0 TDCi Ambiente</td>
+      <td>2013</td>
+      <td>260 000 km</td>
+      <td>17900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>WITAM WSZYSTKICH ZAINTERESOWANYCH FORD MONDEO Nowy akumulator nowe tarcze i klocki przód bardzo ładne opony zimowe wymieniony olej i filtr nowe amortyzatory tył nowy alternator Samochód z oryginalnym przebiegiem 260000 km serwisowany auto pochodzi z polskiego salonu koszt przerejestrowania 66,50 ZŁ faktura vat marża Możliwość skorzystania z stacji diagnostycznej lub ASO Dla kupującego wystawiona będzie faktura zwalniająca z podatku od wzbogacenia. Wystarczy jedynie udać się do wydział komunikacj</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/jeep-grand-cherokee-ID6HMQXz.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Jeep Grand Cherokee 3.6 V6 Overland Summit</td>
+      <td>2014</td>
+      <td>142 000 km</td>
+      <td>79000.00</td>
+      <td>Benzyna+LPG</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam posiadam na sprzedaż Jeepa w pięknym kolorze auto od dwóch lat w Polsce jestem drugim właścicielem po wymianie tarcz i klocków oleje skrzynia i silnik chłodnica oleju aluminiowa nowa chłodnica wody i inne opony wielosezonowe gaz założony po sprawdzeniu auto ładnie się prezentuje zwraca uwagę polecam osoby zainteresowane proszę o kontakt jeśli nie odbiorę proszę o SMS oddzwonię</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/skoda-kamiq-ID6HN1TK.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Skoda Kamiq</td>
+      <td>2025</td>
+      <td>1 km</td>
+      <td>110900.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Motorpol Wrocław - największy na Dolnym Śląsku autoryzowany salon i serwis marek Volkswagen, SEAT, Cupra i Skoda. aleja Karkonoska 81 53-015 Wrocław Oferta nr: 2025337160 Model: Kamiq Wersja wyposażenia: Edition 130 Wersja silnikowa: 1.5 TSI, 150 KM / 112 kW Skrzynia biegów: automatyczna, DSG Napęd: przedni Kolor tapicerki: Loft Kolor lakieru: Szary Graphite, metalizowany Cena katalogowa: 127 100,00 zł najniższa cena z ostatnich 30 dni przed obniżką 127 100,00 zł Wybrane elementy wyposażenia sta</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/opel-vivaro-ID6HMVTc.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Opel Vivaro</td>
+      <td>2019</td>
+      <td>246 207 km</td>
+      <td>36900.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Witam. Na sprzedaż samochód 9 osobowy (Bus). Samochód (oprócz uszkodzeń widocznych na zdjęciach) sprawny, odpala i jeździ ( silnik, zawieszenie ok) Samochód do momentu stłuczki w ciągłej eksploatacji. Wszystkie naprawy i wymiany olejów, płynów robione na czas. Posiadam pełną dokumentacje w postaci Fv. Więcej informacji udzielę telefonicznie.</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/hyundai-elantra-ID6HDbpk.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Hyundai Elantra 1.6 Comfort</td>
+      <td>2012</td>
+      <td>207 000 km</td>
+      <td>20800.00</td>
+      <td>Benzyna</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Sprzedam samochód Hyundai Elantra z 2012 roku. Jestem drugim właścicielem kupując go w 2023 roku. Poprzedni właściciele zakupili go w polskim salonie. Samochód jest w bardzo dobrym stanie mechanicznym, regularnie wymieniany w nim był olej oraz filtry, a także klocki hamulcowe. W październiku 2025 roku były także wymieniane amortyzatory, oraz tarcze hamulcowe Wnętrze zachowane bez uszkodzeń, z wymienianą gałką skrzyni biegów, z oryginalnym radiem oraz zainstalowanym czujnikiem parkowania z tyłu.</td>
+    </tr>
+    <tr>
+      <td><a href="https://www.otomoto.pl/osobowe/oferta/volkswagen-touran-ID6HN1A9.html" target="_blank">🔗 Otwórz</a></td>
+      <td>NaN</td>
+      <td>Volkswagen Touran 1.9 TDI DPF Highline</td>
+      <td>2005</td>
+      <td>310 000 km</td>
+      <td>9000.00</td>
+      <td>Diesel</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Sprzedam Volkswagena Tourana 1.9TDI 105KM, kod silnika BKC, 6-biegowa skrzynia manualna. Auto ma 310 000 km przebiegu, stan techniczny oraz wizualny dobry. Do zrobienia jest podsufitka, oraz zamek w tylnych lewych drzwiach. Maska z lekką wgniotką i odpryskiem. Auto posiada czujniki parkowania z tyłu, klimatronik dwustrefowy, podgrzewanie siedzenia z przodu, podgrzewane lusterka, czujnik deszczu. Zapraszam do kontaktu.</td>
+    </tr>
+  </tbody>
+</table>
+    </div>
+    <script>
+        $(document).ready(function() {
+            $('table').DataTable({
+                pageLength: 25,
+                order: [[5, 'asc']],
+                language: {
+                    search: "🔍 Szukaj:",
+                    lengthMenu: "Pokaż _MENU_ rekordów",
+                    info: "Pokazuje _START_ do _END_ z _TOTAL_ samochodów",
+                    infoEmpty: "Brak wyników",
+                    infoFiltered: "(filtrowane z _MAX_ rekordów)",
+                    paginate: {
+                        first: "Pierwszy",
+                        last: "Ostatni",
+                        next: "Następny",
+                        previous: "Poprzedni"
+                    },
+                    zeroRecords: "Nie znaleziono pasujących wyników"
+                }
+            });
+        });
+    </script>
+</body>
+</html>
